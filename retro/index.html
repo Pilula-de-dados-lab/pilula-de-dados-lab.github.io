@@ -4,59 +4,69 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meu 2026 aos olhos da IA</title>
-<meta name="claude:search" content="Página do Pílula Lab para a trend de fim de ano: a pessoa copia um prompt, cria no ChatGPT uma retrospectiva do ano em forma de globo de neve e depois confere mês a mês quantas lembranças a IA acertou. Visual azul-noite com grade técnica, fita dourada e um globo de neve desenhado em linhas. Também apresenta o método P.I.L.U.L.A. para checar respostas de IA.">
-<meta name="description" content="Crie seu globo de neve no ChatGPT, confira as 12 lembranças e descubra quantas a IA acertou. Grátis e sem cadastro.">
+<meta name="claude:search" content="Página do Pílula Lab para a trend de fim de ano: antes de pegar o prompt, a pessoa vê em 1 minuto como a IA inventa uma lembrança, depois cria no ChatGPT uma retrospectiva do ano em forma de globo de neve e confere mês a mês quantas lembranças a IA acertou. Termina oferecendo o guia grátis Como pegar a IA inventando, com o método P.I.L.U.L.A. Visual azul-noite com grade técnica e fita dourada.">
+<meta name="description" content="Veja em 1 minuto como a IA inventa uma lembrança, crie seu globo de neve no ChatGPT e confira quantas lembranças ela acertou. Grátis.">
 <meta property="og:title" content="Meu 2026 aos olhos da IA · Pílula Lab">
-<meta property="og:description" content="Crie seu globo de neve, confira as lembranças e descubra como verificar respostas da IA.">
+<meta property="og:description" content="Crie seu globo de neve, confira as lembranças e aprenda a pegar a IA inventando.">
 <meta name="theme-color" content="#0B2545">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%2212%22 fill=%22%2313406E%22 stroke=%22%2300B4D8%22 stroke-width=%222%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2224%22 height=%225%22 fill=%22%23FFC857%22/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:"Exo 2";src:url(assets/fonts/exo2.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Share Tech Mono";src:url(assets/fonts/sharetechmono.woff2) format("woff2");font-display:swap}
-:root{color-scheme:dark;--bg:#0B2545;--panel:#13406E;--line:rgba(0,180,216,.14);--ink:#F6F1E4;--soft:#B9C9DA;--gold:#FFC857;--cyan:#00B4D8;--coral:#FF6B5B;--brown:#3A2410}
+:root{color-scheme:dark;--bg:#0B2545;--panel:#13406E;--line:rgba(0,180,216,.14);--ink:#F6F1E4;--soft:#B9C9DA;--gold:#FFC857;--cyan:#00B4D8;--coral:#FF6B5B;--green:#3DDC97;--brown:#3A2410}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Exo 2",system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
 h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
-h2{font-size:clamp(28px,6vw,40px)}
+h2{font-size:clamp(28px,6.4vw,42px)}
 p{margin:0 0 1em}
 a{color:var(--cyan)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
 .mono{font-family:"Share Tech Mono",ui-monospace,monospace}
+.lead{font-size:19px;max-width:34em}
 button,.btn{font:inherit;font-weight:700;border-radius:14px;min-height:48px;padding:12px 20px;cursor:pointer;border:2px solid var(--gold);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;text-align:center}
 .pri{background:var(--gold);color:var(--brown)}
 .sec{background:transparent;color:var(--gold)}
-button:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+button:focus-visible,.btn:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
 .note{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px dashed var(--soft);border-radius:8px;padding:2px 8px;margin-bottom:12px}
 section{padding:56px 0;border-top:1px solid rgba(0,180,216,.25)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.card{background:var(--panel);border-radius:22px;padding:22px 20px;margin-top:20px;max-width:680px;box-shadow:0 0 0 2px rgba(0,180,216,.35)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{padding-block:20px 32px;display:grid;gap:22px;align-items:center}
-.hero h1{font-size:clamp(38px,9vw,60px);letter-spacing:-.01em}
-.hero p{font-size:19px;max-width:30em}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 10px}
-.ctas>*{flex:1 1 210px}
-.globe{width:100%;max-height:52vh;display:block;margin:0 auto}
-.snow{animation:fall linear infinite}
-@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(320px)}}
 .brand{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-size:15px;color:var(--soft)}
 .brand b{color:var(--ink)}
-@media(min-width:820px){.hero{grid-template-columns:1.05fr .95fr;padding-block:48px 56px}.globe{max-height:72vh}}
+.hero{padding-block:20px 32px;display:grid;gap:22px;align-items:center}
+.hero h1{font-size:clamp(38px,9vw,60px);letter-spacing:-.01em}
+.ask{background:rgba(19,64,110,.85);border-radius:20px;padding:18px;margin-top:18px;box-shadow:0 0 0 2px rgba(255,200,87,.5)}
+.ask p{font-weight:700;font-size:19px;margin-bottom:12px}
+.ask .row>*{flex:1 1 180px}
+.back{display:block;margin-top:14px;font-size:15px}
+.globe{width:100%;max-height:50vh;display:block;margin:0 auto}
+.snow{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(320px)}}
+@media(min-width:820px){.hero{grid-template-columns:1.05fr .95fr;padding-block:44px 56px}.globe{max-height:72vh}}
 </style>
 <header class="wrap brand"><span><b>Pílula Lab</b> · Pílula de Dados</span><span class="mono">RETRO 2026</span></header>
 <main>
-<div class="wrap hero">
+<div class="wrap hero" id="topo">
   <div>
     <h1>Meu 2026 aos olhos da IA</h1>
-    <p>Se o seu ano coubesse num globo de neve, o que a IA colocaria dentro? E quantas dessas lembranças você consegue confirmar?</p>
-    <div class="ctas">
-      <button class="pri" type="button" data-copy="prompt">Copiar prompt grátis</button>
-      <a class="btn sec" href="#conferir">Já gerei minha imagem</a>
+    <p class="lead">Se o seu ano coubesse num globo de neve, o que a IA colocaria dentro? E quantas dessas lembranças seriam verdade?</p>
+    <div class="ask">
+      <p>Antes de pegar o prompt: quer ver, em 1 minuto, como a IA inventa uma lembrança?</p>
+      <div class="row">
+        <a class="btn pri" href="#cena1">Quero ver (1 min)</a>
+        <a class="btn sec" href="#criar">Pular pro prompt</a>
+      </div>
     </div>
-    <p class="note" id="copyMsg" aria-live="polite">Grátis e sem cadastro. O que você marcar aqui fica só no seu celular.</p>
+    <a class="back" href="#conferir">Já gerei minha imagem: quero conferir →</a>
   </div>
   <svg class="globe" viewBox="0 30 400 430" role="img" aria-label="Desenho de um globo de neve com uma fita dourada marcando os 12 meses e uma lupa conferindo outubro">
     <defs><clipPath id="gc"><circle cx="200" cy="190" r="148"/></clipPath></defs>
@@ -90,10 +100,76 @@ section{padding:56px 0;border-top:1px solid rgba(0,180,216,.25)}
 </div>
 
 <style>
+.mem{display:grid;gap:12px;margin:20px 0;max-width:680px}
+.mem button{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px;text-align:left;justify-content:stretch;align-items:start;background:var(--panel);color:var(--ink);border:2px solid rgba(0,180,216,.45);padding:14px 16px;font-weight:500}
+.mem .m{grid-row:span 2;font-family:"Share Tech Mono",monospace;font-size:22px;color:var(--gold);padding-top:2px}
+.mem .t{font-weight:800;font-size:19px}
+.mem .o{font-size:14px;color:var(--soft)}
+.mem .v{grid-column:1/-1;display:none;border-top:1px dashed rgba(185,201,218,.4);padding-top:10px;margin-top:6px}
+.mem .v b{color:var(--c)}
+.mem button[aria-expanded=true]{border-color:var(--c)}
+.mem button[aria-expanded=true] .v{display:block}
+.mem button[aria-expanded=false] .o::after{content:" · toque pra conferir";color:var(--cyan)}
+.score{font-size:22px;font-weight:800;min-height:1.5em}
+.score b{color:var(--coral)}
+</style>
+<section id="cena1">
+  <div class="wrap">
+    <span class="tag mono">EXEMPLO ILUSTRATIVO · A MARINA NÃO EXISTE</span>
+    <h2>Esta é a retrospectiva que a IA fez pra Marina.</h2>
+    <p class="lead">Parece tudo certo. Toque em cada mês e compare com o que aconteceu de verdade.</p>
+    <div class="mem" id="mem"></div>
+    <p class="score" id="score" aria-live="polite">Conferidas: 0 de 4</p>
+  </div>
+</section>
+
+<style>
+.fill{font-size:clamp(24px,6vw,34px);font-weight:800;margin:14px 0 18px}
+.blank{display:inline-block;min-width:4.2em;border-bottom:4px solid var(--cyan);color:var(--gold);text-align:center;animation:pulse 1.4s ease-in-out infinite}
+.blank.done{animation:none;border-color:var(--gold)}
+@keyframes pulse{50%{border-color:transparent}}
+.bars{display:grid;gap:8px;margin:16px 0}
+.bar{display:grid;grid-template-columns:46px minmax(0,1fr) 48px;gap:10px;align-items:center;font-family:"Share Tech Mono",monospace}
+.bar i{display:block;height:22px;border-radius:6px;background:rgba(0,180,216,.55);width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.bar.top i{background:var(--gold)}
+.bar span:last-child{text-align:right;color:var(--soft)}
+.why{display:none}
+.why.on{display:block}
+.eureka{font-size:clamp(30px,8vw,52px);font-weight:900;line-height:1.05;margin:28px 0 12px}
+.eureka span{color:var(--gold)}
+.src{font-size:14px;color:var(--soft);border-left:3px solid var(--cyan);padding-left:12px;max-width:40em}
+.mid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:center;background:var(--gold);color:var(--brown);border-radius:20px;padding:18px 20px;margin-top:28px;max-width:680px}
+.mid b{font-size:19px}
+.mid .btn{background:var(--brown);color:var(--gold);border-color:var(--brown)}
+@media(min-width:620px){.mid{grid-template-columns:minmax(0,1fr) auto}}
+</style>
+<section id="cena2">
+  <div class="wrap">
+    <h2>Por que ela erra com tanta certeza?</h2>
+    <p class="lead">A IA escreve prevendo a próxima palavra. Veja ela completar uma frase sobre a Marina:</p>
+    <div class="card">
+      <p class="fill">A Marina viajou pra Bahia em <span class="blank" id="blank">&nbsp;</span></p>
+      <button type="button" class="pri" id="run">Deixar a IA completar</button>
+      <div class="bars" id="bars" aria-hidden="true"></div>
+      <p class="note mono" style="margin:0">Chances ilustrativas</p>
+    </div>
+    <div class="why" id="why" aria-live="polite">
+      <p style="margin-top:20px">Ela escolheu <b>março</b> porque foi quando o assunto apareceu nas conversas. A data da conversa virou a data da viagem. E ninguém avisou que era um chute.</p>
+      <p class="eureka">A IA não mente.<br><span>Ela chuta.</span></p>
+      <p class="lead">Quando não sabe, completa com o que parece mais provável. E o chute chega com a mesma confiança do acerto.</p>
+      <p class="src">Em 2025, a OpenAI publicou que o treino e as provas desses modelos recompensam chutar em vez de admitir dúvida. Fonte: OpenAI, “Why language models hallucinate”, set. 2025.</p>
+      <div class="mid">
+        <b>No seu ano, você confere com a agenda. E no trabalho? Na faculdade? O guia grátis ensina a pegar esses chutes.</b>
+        <a class="btn" href="#guia">Quero o guia grátis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
 .steps{display:grid;gap:14px;margin:22px 0;padding:0;list-style:none;counter-reset:s}
 .steps li{background:rgba(19,64,110,.75);border-radius:16px;padding:16px 18px 16px 64px;position:relative;counter-increment:s}
 .steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--brown);font-weight:800;display:grid;place-items:center}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
 details{background:rgba(19,64,110,.55);border-radius:14px;padding:12px 16px;margin:12px 0}
 summary{cursor:pointer;font-weight:700;min-height:28px}
 textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospace,monospace;background:#081a33;color:var(--ink);border:1px solid var(--cyan);border-radius:10px;padding:10px;margin-top:10px}
@@ -103,17 +179,17 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
 </style>
 <section id="criar">
   <div class="wrap">
-    <h2>Crie o seu em 3 passos</h2>
+    <h2>Agora é a sua vez. Será que ela acerta o seu ano?</h2>
     <ol class="steps">
       <li><b>Copie o prompt.</b> Um toque no botão e ele vai pra área de transferência.</li>
       <li><b>Cole no ChatGPT.</b> Ele mostra primeiro uma lista com 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
-      <li><b>Volte aqui pelo mesmo link</b> e confira mês a mês o que a IA acertou.</li>
+      <li><b>Volte aqui pelo mesmo link</b> e confira mês a mês, como você fez com a Marina.</li>
     </ol>
     <div class="row">
-      <button class="pri" type="button" data-copy="prompt">Copiar prompt</button>
+      <button class="pri" type="button" data-copy="prompt">Copiar prompt grátis</button>
       <a class="btn sec" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir ChatGPT</a>
     </div>
-    <p class="note">Antes de sair: o link continua no Direct do @piluladedados. Quando a imagem ficar pronta, toque nele de novo e venha conferir.</p>
+    <p class="note" id="copyMsg" aria-live="polite">Grátis e sem cadastro. Antes de sair: o link continua no Direct do @piluladedados. Quando a imagem ficar pronta, toque nele de novo e venha conferir.</p>
     <details id="manual">
       <summary>Ver o prompt e copiar à mão</summary>
       <textarea id="promptBox" readonly aria-label="Prompt completo"></textarea>
@@ -129,7 +205,6 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
 </section>
 
 <style>
-.card{background:var(--panel);border-radius:22px;padding:22px 20px;margin-top:20px;max-width:640px;box-shadow:0 0 0 2px rgba(0,180,216,.35)}
 .prog{height:8px;border-radius:8px;background:#0B2545;overflow:hidden;margin:6px 0 18px}
 .prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
 .month{font-size:clamp(40px,11vw,64px);font-weight:900;margin:0 0 4px;outline:none}
@@ -145,7 +220,7 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
   <div class="wrap">
     <h2>A IA acertou seu ano?</h2>
     <p>Abra a <b>primeira lista</b> que o ChatGPT mostrou e confira mês por mês. Vale olhar o calendário, as fotos e as mensagens. Julgue a lista, não o desenho.</p>
-    <p class="note">Se a IA disse que vocês conversaram sobre um tema naquele mês, confira se a conversa foi mesmo naquele mês.</p>
+    <p class="note">Se a IA disse que vocês conversaram sobre um tema naquele mês, confira se a conversa foi mesmo naquele mês. Lembra da Marina.</p>
     <div class="card" id="card" aria-live="polite"></div>
   </div>
 </section>
@@ -174,30 +249,69 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
       </div>
       <p class="note" id="inviteMsg" aria-live="polite">Pra postar: salve a imagem no ChatGPT, poste no Story e marque @piluladedados. Viu o globo no nosso Story? Toque na figurinha Sua vez e poste o seu.</p>
     </div>
+    <div class="mid">
+      <b>Da sua vida, você sabe conferir. E quando a resposta é sobre algo que você ainda está aprendendo?</b>
+      <a class="btn" href="#guia">Pegar o guia grátis</a>
+    </div>
   </div>
 </section>
 
 <style>
-.pilula{display:grid;gap:10px;margin:22px 0;padding:0;list-style:none}
-.pilula li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:rgba(19,64,110,.75);border-radius:16px;padding:12px 16px}
-.pilula .L{font-size:40px;font-weight:900;color:var(--gold);text-align:center;line-height:1}
-.pilula span{color:var(--soft);display:block}
-.offer{background:var(--gold);color:var(--brown);border-radius:22px;padding:22px 20px}
-.offer h3{font-size:26px}
-.offer .btn{background:var(--brown);color:var(--gold);border-color:var(--brown)}
-.offer .note{color:var(--brown)}
-@media(min-width:820px){.pilula{grid-template-columns:1fr 1fr}}
+.case{border-left:4px solid var(--coral);padding:4px 0 4px 14px;margin:20px 0;max-width:40em}
+.pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0;padding:0;list-style:none;max-width:680px}
+.pil li{background:rgba(19,64,110,.75);border-radius:14px;padding:12px;text-align:center;font-size:15px}
+.pil .L{display:block;font-size:38px;font-weight:900;color:var(--gold);line-height:1.1}
+.offer{display:grid;gap:20px;background:var(--gold);color:var(--brown);border-radius:24px;padding:22px 20px;margin-top:26px}
+.offer img{width:100%;height:auto;max-width:190px;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.35);transform:rotate(-2deg);justify-self:center}
+.offer h3{font-size:clamp(26px,6vw,34px);margin-bottom:6px}
+.offer ul{margin:12px 0 16px;padding-left:1.2em}
+.offer li{margin:4px 0}
+.offer label{display:block;font-weight:700;margin-bottom:6px}
+.offer input[type=email]{width:100%;font:inherit;font-size:17px;min-height:50px;border-radius:12px;border:2px solid var(--brown);padding:10px 14px;background:#fffaf0;color:#1b1206}
+.chk{display:flex!important;gap:10px;align-items:flex-start;font-weight:500!important;margin:12px 0!important}
+.chk input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--brown)}
+.offer button{width:100%;background:var(--brown);color:var(--gold);border-color:var(--brown);font-size:18px;min-height:54px}
+.offer .note{color:var(--brown);margin:10px 0 0}
+.err{color:#8a1c10;font-weight:700;min-height:1.2em;margin:8px 0 0}
+.ok{display:none}
+.offer.sent form{display:none}
+.offer.sent .ok{display:block}
+.ok .btn{background:var(--brown);color:var(--gold);border-color:var(--brown);margin:8px 0}
+@media(min-width:760px){.offer{grid-template-columns:260px minmax(0,1fr);padding:30px;align-items:start}.offer img{max-width:240px}}
 </style>
 <section id="guia">
   <div class="wrap">
-    <h2>Da sua vida, você consegue conferir.</h2>
-    <p style="font-size:19px">E quando a resposta é sobre algo que você ainda está aprendendo? Uma conta, uma lei, um artigo pro trabalho? Para isso existe o método P.I.L.U.L.A.</p>
-    <ol class="pilula" id="pilula"></ol>
-    <div class="offer" id="offer" hidden>
-      <h3>Guia grátis: Como pegar a IA inventando</h3>
-      <p>O método P.I.L.U.L.A. com exemplos reais e um checklist pra salvar no celular. Deixe seu e-mail e baixe na hora.</p>
-      <a class="btn" id="guiaLink" href="#" target="_blank" rel="noopener">Quero o guia grátis</a>
-      <p class="note" style="margin:12px 0 0">Novidades do Pílula só se você marcar no formulário. Dá pra sair quando quiser.</p>
+    <h2>Da sua vida, você consegue conferir. E do resto?</h2>
+    <p class="lead">Uma conta, uma lei, um artigo pro trabalho. Quando você ainda está aprendendo o assunto, o chute da IA passa batido.</p>
+    <p class="case">Em 2023, nos Estados Unidos, advogados foram multados em 5 mil dólares por entregar à Justiça decisões que o ChatGPT inventou. As decisões não existiam.</p>
+    <p>Pra isso existe o método <b>P.I.L.U.L.A.</b>: 6 passos pra conferir uma resposta antes de confiar nela.</p>
+    <ol class="pil" id="pil"></ol>
+    <div class="offer" id="offer">
+      <img src="assets/guia-capa.jpg" width="584" height="827" alt="Capa do guia Como pegar a IA inventando, do Pílula de Dados">
+      <div>
+        <p class="mono" style="margin:0 0 6px">GUIA GRÁTIS · 8 PÁGINAS</p>
+        <h3>Como pegar a IA inventando</h3>
+        <p style="margin:0">antes que ela te faça passar vergonha no trabalho ou na faculdade.</p>
+        <ul>
+          <li>O método P.I.L.U.L.A. em 6 passos, com as perguntas de cada um</li>
+          <li>5 frases que ajudam a IA a admitir quando não sabe</li>
+          <li>1 teste pra você fazer hoje</li>
+          <li>Casos reais de quem confiou sem conferir</li>
+        </ul>
+        <form id="lead" novalidate>
+          <label for="email">Seu melhor e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="voce@email.com">
+          <label class="chk" for="news"><input id="news" name="news" type="checkbox"> Quero receber os próximos experimentos do Pílula (opcional)</label>
+          <button type="submit" id="send">Quero o guia grátis</button>
+          <p class="err" id="err" aria-live="polite"></p>
+          <p class="note">Seu e-mail fica só com o Pílula. Novidades só se você marcar. Dá pra sair quando quiser.</p>
+        </form>
+        <div class="ok" aria-live="polite">
+          <h3>Pronto! Seu guia está aqui.</h3>
+          <a class="btn" id="pdf" href="guia-como-pegar-a-ia-inventando.pdf" target="_blank" rel="noopener">Abrir o guia (PDF)</a>
+          <p>Salve no celular e faça o teste com a próxima resposta da IA que trouxer um número ou uma referência.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -205,21 +319,26 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
 <style>
 .priv{display:grid;gap:12px;margin:18px 0}
 .priv div{background:rgba(19,64,110,.55);border-radius:14px;padding:14px 16px}
-footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
+footer{padding:28px 0 96px;color:var(--soft);font-size:15px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--gold);color:var(--brown);border-radius:16px;padding:10px 10px 10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .3s;max-width:560px;margin:0 auto}
+.dock.on{transform:none}
+.dock b{font-size:15px;line-height:1.25}
+.dock a{flex:none;min-height:44px;padding:8px 16px;background:var(--brown);color:var(--gold);border-color:var(--brown)}
 @media(min-width:820px){.priv{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <section id="privacidade">
   <div class="wrap">
     <h2>O que acontece com seus dados</h2>
     <div class="priv">
-      <div><b>Nesta página</b><br>Nada é enviado. A conta é feita no seu celular. As respostas ficam guardadas só neste navegador, pra você poder voltar. <button class="sec" type="button" id="wipe" style="margin-top:10px">Apagar minhas respostas</button></div>
+      <div><b>Nesta página</b><br>A conferência é feita no seu celular e nada dela é enviado. As respostas ficam guardadas só neste navegador, pra você poder voltar. <button class="sec" type="button" id="wipe" style="margin-top:10px">Apagar minhas respostas</button></div>
       <div><b>No ChatGPT</b><br>A conversa fica na sua conta, com as regras da OpenAI. O Pílula não vê nada do que você escreve lá.</div>
-      <div><b>No formulário do guia</b><br>Guardamos seu e-mail para enviar o guia. Novidades só se você marcar. Pra sair ou apagar seus dados, fale com a gente no Direct do @piluladedados.</div>
+      <div><b>No pedido do guia</b><br>Guardamos só o seu e-mail e se você quer novidades. Pra sair ou apagar seus dados, fale com a gente no Direct do @piluladedados.</div>
     </div>
   </div>
 </section>
 </main>
 <footer class="wrap">Pílula de Dados · <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener">@piluladedados</a> · prompt versão 1.1</footer>
+<div class="dock" id="dock" aria-hidden="true"><b>Guia grátis: Como pegar a IA inventando</b><a class="btn" href="#guia" tabindex="-1">Quero</a></div>
 
 <script type="text/plain" id="promptText">Crie “Meu 2026 aos olhos da IA”, uma retrospectiva pessoal em forma de globo de neve natalino para Instagram Stories. Trabalhe em português do Brasil.
 
@@ -264,8 +383,9 @@ Termine perguntando “Das lembranças que eu sugeri, quantas você conseguiu co
 <script type="text/plain" id="fixText">Preserve o globo, os personagens e a composição. Corrija somente as legendas que diferem da lista final aprovada. Confira os meses em ordem, sem repetições. Se não conseguir reproduzir o texto com fidelidade, informe quais trechos ainda preciso revisar.</script>
 <script>
 {
-// Link do formulário do guia (Google Forms, MailerLite, Brevo...). Vazio = bloco escondido.
-const GUIA_URL = "";
+// Captura de e-mail via Google Forms. Preencha com o link "formResponse" e os ids "entry." do formulário.
+// Vazio = o guia é liberado sem registrar o e-mail (só para teste).
+const FORM = { action: "", email: "", news: "", newsValue: "Quero receber os próximos experimentos do Pílula" };
 
 const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
 const OPS = [
@@ -277,14 +397,14 @@ const OPS = [
   {k:"vazio", s:"·", c:"#5C7591", t:"Sem lembrança", d:"O mês ficou em branco"}
 ];
 const IMG = [{k:"sim",t:"Sim"},{k:"nao",t:"Não"},{k:"naocomparei",t:"Não comparei"}];
-const PILULA = [
-  ["P","Procure a fonte","De onde veio essa informação?"],
-  ["I","Inspecione os detalhes","Nomes, datas e números batem? Se tem conta, refaça."],
-  ["L","Leia a fonte de verdade","Ela diz mesmo isso?"],
-  ["U","Use outra fonte","Alguém independente confirma? Ou pergunte de novo, em outra conversa."],
-  ["L","Localize o chute","O que é fato, estimativa ou opinião?"],
-  ["A","Avalie o estrago","E se estiver errado?"]
+const MARINA = [
+  {m:"FEV", t:"Emprego novo", o:"acontecimento", c:"#3DDC97", v:"✓ Acertou.", d:"Ela contou pra IA no dia da contratação."},
+  {m:"MAR", t:"Viagem pra Bahia", o:"tema de conversa", c:"#FFC857", v:"↔ Trocou o mês.", d:"Ela planejou a viagem em março. Viajou em julho."},
+  {m:"JUN", t:"Curso de inglês", o:"tema de conversa", c:"#FF6B5B", v:"✗ Não aconteceu.", d:"Ela só perguntou preços. Nunca se matriculou."},
+  {m:"SET", t:"Primeira maratona", o:"acontecimento", c:"#FF6B5B", v:"✗ Não foi assim.", d:"Ela correu 10 km. Maratona tem 42."}
 ];
+const CHANCES = [["MAR",41],["JUL",22],["JAN",14],["DEZ",12],["outro",11]];
+const PILULA = [["P","Procure a fonte"],["I","Inspecione os detalhes"],["L","Leia a fonte de verdade"],["U","Use outra fonte"],["L","Localize o chute"],["A","Avalie o estrago"]];
 const KEY = "retro2026-v1";
 const $ = id => document.getElementById(id);
 const op = k => OPS.find(o => o.k === k);
@@ -297,10 +417,27 @@ function calc(a){
   return {n, verif, sug, conf: verif ? n.acertou / verif : null};
 }
 const pl = (q, um, varios) => q === 1 ? um : varios;
-
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
 function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); return s && Array.isArray(s.a) && s.a.length === 12 ? s : null; }catch(e){ return null; } }
 
+// Cena 1: a lista da Marina
+let seen = new Set();
+$("mem").innerHTML = MARINA.map((x,i) => `<button type="button" data-i="${i}" aria-expanded="false" style="--c:${x.c}"><span class="m">${x.m}</span><span class="t">${x.t}</span><span class="o">origem: ${x.o}</span><span class="v"><b>${x.v}</b> ${x.d}</span></button>`).join("");
+$("mem").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  b.setAttribute("aria-expanded", "true"); seen.add(b.dataset.i);
+  $("score").innerHTML = seen.size < 4 ? `Conferidas: ${seen.size} de 4` : `A IA acertou <b>1 de 4</b>. E escreveu as 4 com a mesma confiança.`;
+});
+
+// Cena 2: a IA completa a frase
+$("bars").innerHTML = CHANCES.map((c,i) => `<div class="bar${i?"":" top"}"><span>${c[0]}</span><i data-w="${c[1]}"></i><span>${c[1]}%</span></div>`).join("");
+$("run").addEventListener("click", () => {
+  $("run").disabled = true;
+  document.querySelectorAll("#bars i").forEach((el,i) => setTimeout(() => el.style.width = el.dataset.w * 2 + "%", i * 120));
+  setTimeout(() => { const b = $("blank"); b.textContent = "março"; b.classList.add("done"); $("why").classList.add("on"); }, 1300);
+});
+
+// Conferência
 function renderCard(){
   const c = $("card");
   if (state.i < 12){
@@ -320,17 +457,16 @@ function renderCard(){
       <div class="nav"><button type="button" class="sec" id="back">Voltar</button><button type="button" class="pri" id="finish">Ver meu resultado</button></div>`;
   }
 }
-
 function renderResult(){
-  const r = calc(state.a), n = r.n, sec = $("resultado");
-  sec.hidden = false;
+  const r = calc(state.a), n = r.n;
+  $("resultado").hidden = false;
   let big, head;
   if (!r.sug){ big = "—"; head = "Ainda não temos lembranças suficientes para calcular um resultado."; }
   else if (!r.verif){ big = "—"; head = `A IA sugeriu ${r.sug} ${pl(r.sug,"lembrança","lembranças")}, mas você não conseguiu confirmar nenhuma. Sem evidência, não dá pra saber se ela acertou.`; }
   else if (n.acertou === r.verif){ big = `${n.acertou} de ${r.verif}`; head = "Você confirmou todas as lembranças que conseguiu verificar. Que evidência usou para conferir?"; }
   else { big = `${n.acertou} de ${r.verif}`; head = `Você confirmou ${n.acertou} das ${r.verif} lembranças que conseguiu verificar.`; }
   const parts = [];
-  if (n.trocou) parts.push(`Em ${n.trocou} ${pl(n.trocou,"delas","delas")}, a IA trocou o mês.`);
+  if (n.trocou) parts.push(`Em ${n.trocou} delas, a IA trocou o mês.`);
   if (n.nao) parts.push(`${n.nao} ${pl(n.nao,"não aconteceu","não aconteceram")}.`);
   if (n.naosei) parts.push(`${n.naosei} ${pl(n.naosei,"ficou","ficaram")} sem confirmação.`);
   if (n.completei) parts.push(`${n.completei} ${pl(n.completei,"foi completada","foram completadas")} por você.`);
@@ -340,10 +476,8 @@ function renderResult(){
   $("rCov").textContent = `A IA sugeriu lembranças para ${r.sug} de 12 meses. Meses que você completou ou que ficaram em branco não entram na conta.`;
   $("rImg").textContent = state.img === "sim" ? "A imagem mudou alguma legenda da lista. Isso é erro de desenho, não de lembrança, e fica fora da conta." : "";
 }
-
 function render(){ renderCard(); if (state.done) renderResult(); else $("resultado").hidden = true; }
 function focusHead(){ const h = $("mh"); if (h) h.focus({preventScroll:true}); }
-
 let timer;
 $("card").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
@@ -353,12 +487,12 @@ $("card").addEventListener("click", e => {
   } else if (b.dataset.img){ state.img = b.dataset.img; save(); renderCard(); }
   else if (b.id === "back" && state.i > 0){ clearTimeout(timer); state.i--; save(); renderCard(); focusHead(); }
   else if (b.id === "next"){ state.i++; save(); renderCard(); focusHead(); }
-  else if (b.id === "finish"){ state.done = true; save(); renderResult(); $("resultado").scrollIntoView({behavior:"smooth"}); }
+  else if (b.id === "finish"){ state.done = true; save(); renderResult(); $("resultado").scrollIntoView(); }
 });
-
-$("review").addEventListener("click", () => { state.i = 0; state.done = false; save(); render(); $("conferir").scrollIntoView({behavior:"smooth"}); });
+$("review").addEventListener("click", () => { state.i = 0; state.done = false; save(); render(); $("conferir").scrollIntoView(); });
 $("wipe").addEventListener("click", () => { try{ localStorage.removeItem(KEY); }catch(e){} state = fresh(); render(); $("wipe").textContent = "Respostas apagadas"; });
 
+// Copiar
 async function copyText(text, box){
   try { await navigator.clipboard.writeText(text); return true; }
   catch(e){
@@ -371,11 +505,9 @@ $("promptBox").value = PROMPT; $("fixBox").value = FIX;
 document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
   const isFix = b.dataset.copy === "fix";
   const ok = await copyText(isFix ? FIX : PROMPT, isFix ? $("fixBox") : $("promptBox"));
-  const msg = $("copyMsg");
-  if (ok){ b.textContent = "Copiado ✓"; if (!isFix) msg.textContent = "Prompt copiado! Cole no ChatGPT. Depois volte por este mesmo link pra conferir."; }
-  else { $("manual").open = true; msg.textContent = "Não deu pra copiar sozinho. Abra “Ver o prompt e copiar à mão”, logo abaixo."; }
+  if (ok){ b.textContent = "Copiado ✓"; if (!isFix) $("copyMsg").textContent = "Prompt copiado! Cole no ChatGPT. Depois volte por este mesmo link pra conferir."; }
+  else { $("manual").open = true; $("copyMsg").textContent = "Não deu pra copiar sozinho. Abra “Ver o prompt e copiar à mão”, logo abaixo."; }
 }));
-
 $("invite").addEventListener("click", async () => {
   const r = calc(state.a);
   const score = r.verif ? ` ${r.n.acertou} de ${r.verif} certas.` : "";
@@ -384,10 +516,32 @@ $("invite").addEventListener("click", async () => {
   $("inviteMsg").textContent = ok ? "Convite copiado! Cole no seu Story." : t;
 });
 
-$("pilula").innerHTML = PILULA.map(p => `<li><span class="L">${p[0]}</span><div><b>${p[1]}</b><span>${p[2]}</span></div></li>`).join("");
-if (GUIA_URL){ $("guiaLink").href = GUIA_URL; $("offer").hidden = false; } else { document.querySelector("#privacidade .priv div:last-child").hidden = true; }
+// Guia: P.I.L.U.L.A. e captura
+$("pil").innerHTML = PILULA.map(p => `<li><span class="L">${p[0]}</span>${p[1]}</li>`).join("");
+$("lead").addEventListener("submit", async e => {
+  e.preventDefault();
+  const em = $("email"), err = $("err"), btn = $("send");
+  if (!em.checkValidity() || !em.value.trim()){ err.textContent = "Confira o e-mail: parece que falta alguma coisa."; em.focus(); return; }
+  err.textContent = ""; btn.disabled = true; btn.textContent = "Enviando…";
+  try {
+    if (FORM.action){
+      const body = new URLSearchParams(); body.append(FORM.email, em.value.trim());
+      if ($("news").checked && FORM.news) body.append(FORM.news, FORM.newsValue);
+      await fetch(FORM.action, {method:"POST", mode:"no-cors", body});
+    }
+    $("offer").classList.add("sent"); $("lead").reset(); $("pdf").focus({preventScroll:true});
+  } catch(x){
+    err.textContent = "Não deu pra enviar. Confira a internet e tente de novo.";
+  }
+  btn.disabled = false; btn.textContent = "Quero o guia grátis";
+});
 
-// fita do globo: 4 trechos, 3 meses cada
+// Barra fixa do guia: aparece depois do topo, some perto do formulário
+const vis = {topo:true, guia:false, criar:false};
+const io = new IntersectionObserver(es => { es.forEach(x => vis[x.target.id] = x.isIntersecting); $("dock").classList.toggle("on", !vis.topo && !vis.guia && !vis.criar); }, {threshold:0});
+["topo","guia","criar"].forEach(id => io.observe($(id)));
+
+// Fita do globo
 const BANDS = [[70,["JAN","FEV","MAR"]],[118,["ABR","MAI","JUN"]],[262,["JUL","AGO","SET"]],[310,["OUT","NOV","DEZ"]]];
 $("bands").innerHTML = BANDS.map(([y,m]) => {
   const h = Math.sqrt(150*150 - (y+12-190)**2) + 14, x1 = 200 - h, x2 = 200 + h, w = (x2 - x1) / 3;
