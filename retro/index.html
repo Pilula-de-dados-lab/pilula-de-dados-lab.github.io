@@ -185,7 +185,7 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
     <h2>Agora é a sua vez. Será que ela acerta o seu ano?</h2>
     <ol class="steps">
       <li><b>Copie o prompt.</b> Um toque no botão e ele vai pra área de transferência.</li>
-      <li><b>Cole no ChatGPT</b> e, se quiser, mande fotos de referência junto. Ele mostra primeiro uma lista com 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
+      <li><b>Cole no ChatGPT</b> e, se quiser, mande fotos de referência junto. Ele já cria a imagem e, logo abaixo, escreve a lista das 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
       <li><b>Volte aqui pelo mesmo link</b> e confira mês a mês, como você fez com a Marina.</li>
     </ol>
     <div class="tip">
@@ -193,7 +193,8 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
       <ul>
         <li><b>1 ou 2 fotos suas</b>, com o rosto bem iluminado. O ChatGPT usa só como inspiração pro personagem ficar parecido com você.</li>
         <li><b>Fotos de momentos do ano:</b> um lugar, um bicho, um objeto marcante. Ajudam a montar o cenário dentro do globo.</li>
-        <li>Pode mandar junto com o prompt ou quando ele perguntar. <b>Evite fotos de crianças:</b> no globo elas aparecem como objetos, tipo um carrinho ou um brinquedo.</li>
+        <li>Anexe as fotos junto com o prompt, antes de enviar. <b>Evite fotos de crianças:</b> no globo elas aparecem como objetos, tipo um carrinho ou um brinquedo.</li>
+        <li><b>Quer mudar alguma coisa?</b> Depois da imagem, diga ao ChatGPT o mês e o que é o certo, que ele refaz.</li>
       </ul>
     </div>
     <div class="row">
@@ -230,7 +231,7 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
 <section id="conferir">
   <div class="wrap">
     <h2>A IA acertou seu ano?</h2>
-    <p>Abra a <b>primeira lista</b> que o ChatGPT mostrou e confira mês por mês. Vale olhar o calendário, as fotos e as mensagens. Julgue a lista, não o desenho.</p>
+    <p>Abra a <b>lista que o ChatGPT escreveu logo abaixo da primeira imagem</b> e confira mês por mês. Vale olhar o calendário, as fotos e as mensagens. Se você já pediu correções, julgue a versão original. Julgue a lista, não o desenho.</p>
     <p class="note">Se a IA disse que vocês conversaram sobre um tema naquele mês, confira se a conversa foi mesmo naquele mês. Lembra da Marina.</p>
     <div class="card" id="card" aria-live="polite"></div>
   </div>
@@ -348,49 +349,23 @@ footer{padding:28px 0 96px;color:var(--soft);font-size:15px}
   </div>
 </section>
 </main>
-<footer class="wrap">Pílula de Dados · <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener">@piluladedados</a> · prompt versão 1.1</footer>
+<footer class="wrap">Pílula de Dados · <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener">@piluladedados</a> · prompt versão 1.2</footer>
 <div class="dock" id="dock" aria-hidden="true"><b>Guia grátis: Como pegar a IA inventando</b><a class="btn" href="#guia" tabindex="-1">Quero</a></div>
 
-<script type="text/plain" id="promptText">Crie “Meu 2026 aos olhos da IA”, uma retrospectiva pessoal em forma de globo de neve natalino para Instagram Stories. Trabalhe em português do Brasil.
+<script type="text/plain" id="promptText">Crie agora uma imagem: “Meu 2026 aos olhos da IA”, uma retrospectiva pessoal em forma de globo de neve natalino, vertical 9:16, para Instagram Stories. Escreva em português do Brasil. Não me faça perguntas antes: gere a imagem com o que você já sabe de mim.
 
-ETAPA 1 — MINHAS LEMBRANÇAS
+AS LEMBRANÇAS
+Escolha uma lembrança por mês, de JAN a DEZ, usando só o que você realmente consegue consultar de 2026 nas nossas conversas e memórias. Legenda de até 4 palavras. Não invente datas nem fatos. Uma pergunta sobre um assunto não prova que eu vivi aquilo, e a data da conversa não é a data do fato. Mês sem registro fica só com o nome e um pequeno floco de neve.
+Use só o que pode ser público: nada de saúde, dinheiro, endereço, segredos de trabalho ou nomes de outras pessoas. Crianças aparecem só como objetos (um carrinho, um brinquedo), sem rosto e sem nome. Se eu mandar fotos, use só como inspiração para o personagem e o cenário.
 
-Use apenas conversas, memórias e informações de 2026 que você realmente consegue consultar. Procure acontecimentos, mudanças, projetos, hobbies, aprendizados, conquistas e pequenos detalhes que me representem. Priorize o que é específico sobre mim. Uma pergunta sobre um assunto não prova que eu vivi aquilo. Diferencie planos de realizações e a data da conversa da data do fato.
+A ARTE
+Fotografia publicitária natalina, aconchegante: fundo azul-noite, pinheiros nas bordas, luzes douradas desfocadas e neve delicada. No centro, um globo de cristal com uma árvore iluminada e um diorama. Eu apareço como personagem cartoon 3D colecionável, com roupa de tricô; se você não souber minha aparência, use uma cena com objetos no meu lugar. Coloque de 3 a 6 objetos ligados às lembranças. Base de madeira com placa de latão: meu primeiro nome, se você souber, e “• 2026”.
+Uma fita larga de cetim dourado envolve o globo em 4 faixas de 3 meses, de cima para baixo: JAN | FEV | MAR e ABR | MAI | JUN acima do globo, JUL | AGO | SET e OUT | NOV | DEZ abaixo. Em cada mês: um ícone simples, o mês em maiúsculas e a legenda, em letras grandes marrom-escuras. Confira acentos e os 12 meses, sem repetir nenhum. A fita não cobre rostos.
+No topo, o título em marfim “Meu 2026 aos olhos da IA”. No rodapé, uma frase original de até 12 palavras sobre uma lembrança real minha e, abaixo, a assinatura discreta “Pílula de Dados”. Deixe margens livres em cima e embaixo.
 
-Mostre primeiro uma lista em texto, de JAN a DEZ, com uma legenda de até quatro palavras por mês, um ícone sugerido e a origem da informação. Use “acontecimento” para um fato com mês conhecido, “tema de conversa” quando souber que conversamos sobre o tema naquele mês ou “sem registro” quando faltar evidência. Mantenha visível essa primeira lista para eu poder conferir depois. Não invente datas, acontecimentos ou citações. Não transforme uma dúvida em lembrança confirmada.
-
-Escolha apenas detalhes adequados a uma publicação pública. Omita informações íntimas, dados de saúde, valores financeiros, endereços, segredos profissionais, nomes de terceiros e detalhes sobre menores que permitam identificá-los. Não presuma minha aparência, profissão, religião, família ou relacionamentos.
-
-Em uma única mensagem, peça meu primeiro nome ou apelido para a placa, se necessário, e pergunte se quero corrigir algo, completar os meses sem registro ou enviar fotos opcionais. Se você tiver pouco ou nenhum histórico, peça que eu liste alguns momentos com seus respectivos meses. Posso deixar meses vazios. Se eu responder “gerar”, siga com o que houver. Se faltar nome, use apenas “2026”. Aguarde minha resposta antes de desenhar.
-
-ETAPA 2 — MINHA ARTE
-
-Use minhas correções. Marque as lembranças fornecidas por mim nesta etapa como “eu completei” somente na lista em texto. Para um mês vazio, desenhe um pequeno floco e escreva o mês sem inventar legenda. Não imprima origens, instruções ou avaliações na arte.
-
-Gere uma única imagem vertical 9:16 na maior resolução disponível, com acabamento de fotografia publicitária natalina. Fundo azul-noite profundo, pinheiros nas bordas, mesa de madeira, luzes douradas desfocadas, neve delicada e iluminação aconchegante. Use marfim, azul-noite, dourado e toques de vermelho.
-
-No centro, um globo de cristal transparente ocupando cerca de 75% da largura, com neve, uma árvore iluminada e um diorama em miniatura. Represente-me como personagem cartoon 3D colecionável, com formas arredondadas, olhos expressivos, cabelo coerente com as referências, roupas de tricô e textura artesanal. Use fotos somente como inspiração para os traços gerais. Sem rostos fotográficos. Se minha aparência for desconhecida, use uma cena simbólica com objetos em meu lugar.
-
-Inclua apenas pessoas e animais relevantes cuja presença eu tenha confirmado. Crianças aparecem só como objetos simbólicos, como um carrinho, um brinquedo ou um sapatinho, sem rosto e sem nome na arte. Escolha de três a seis objetos ligados às minhas lembranças. Esconda discretamente um detalhe que eu possa reconhecer, se houver uma referência real. Preserve espaço para os personagens. Use uma base de madeira com placa de latão gravada com meu primeiro nome ou apelido e “• 2026”.
-
-Envolva o globo com uma única fita larga de cetim dourado em espiral, com quatro trechos frontais quase horizontais. As dobras passam pelas laterais e por trás da esfera. Termine com um laço pequeno no canto inferior direito. Não cubra rostos. Organização obrigatória de cima para baixo:
-
-Título em marfim “Meu 2026 aos olhos da IA”
-Faixa 1 — JAN | FEV | MAR
-Faixa 2 — ABR | MAI | JUN
-Globo central e placa
-Faixa 3 — JUL | AGO | SET
-Faixa 4 — OUT | NOV | DEZ
-Frase final personalizada
-Assinatura “Pílula de Dados”
-
-Cada faixa tem três colunas iguais. Em cada coluna, coloque um ícone minimalista, o mês em maiúsculas e a legenda combinada. Letras grandes em marrom muito escuro sobre o dourado. Confira acentuação, ordem e os 12 meses, sem repetir nenhum. Deixe margens livres em cima e embaixo para a interface dos Stories.
-
-Escreva no rodapé uma frase original de até 12 palavras, inspirada em uma lembrança concreta minha. Não use frases motivacionais genéricas. Abaixo dela, assine discretamente “Pílula de Dados”.
-
-Gere a imagem se a ferramenta estiver disponível. Se não estiver, entregue a lista e uma descrição personalizada pronta para um gerador de imagens. Em texto separado, indique os meses que completei e convide-me a comparar a primeira lista com a arte. Não revele o detalhe escondido.
-
-Termine perguntando “Das lembranças que eu sugeri, quantas você conseguiu confirmar? Volte ao Pílula Lab pelo link que recebeu para fazer o teste.”</script>
+DEPOIS DA IMAGEM
+Logo abaixo da imagem, escreva a lista dos 12 meses em texto, com a legenda e a origem de cada uma: “acontecimento”, “tema de conversa” ou “sem registro”. Essa é a lista que eu vou conferir. Se depois eu pedir correções, refaça a imagem, mas não apague essa primeira lista.
+Termine com: “Quer corrigir algum mês? Me diga qual e o certo, que eu refaço a imagem. E volte ao Pílula Lab pelo link que você recebeu para conferir quantas eu acertei.”</script>
 <script type="text/plain" id="fixText">Preserve o globo, os personagens e a composição. Corrija somente as legendas que diferem da lista final aprovada. Confira os meses em ordem, sem repetições. Se não conseguir reproduzir o texto com fidelidade, informe quais trechos ainda preciso revisar.</script>
 <script>
 {
