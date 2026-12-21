@@ -173,6 +173,9 @@ section{padding:56px 0;border-top:1px solid rgba(0,180,216,.25)}
 details{background:rgba(19,64,110,.55);border-radius:14px;padding:12px 16px;margin:12px 0}
 summary{cursor:pointer;font-weight:700;min-height:28px}
 textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospace,monospace;background:#081a33;color:var(--ink);border:1px solid var(--cyan);border-radius:10px;padding:10px;margin-top:10px}
+.tip{background:rgba(0,180,216,.14);border:2px solid var(--cyan);border-radius:16px;padding:14px 18px;margin:0 0 16px;max-width:760px}
+.tip ul{margin:10px 0 0;padding-left:1.2em}
+.tip li{margin:6px 0}
 .warn{border:2px solid var(--coral);border-radius:16px;padding:14px 18px;margin-top:18px}
 .warn b{color:var(--coral)}
 @media(min-width:820px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -182,9 +185,17 @@ textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospa
     <h2>Agora é a sua vez. Será que ela acerta o seu ano?</h2>
     <ol class="steps">
       <li><b>Copie o prompt.</b> Um toque no botão e ele vai pra área de transferência.</li>
-      <li><b>Cole no ChatGPT.</b> Ele mostra primeiro uma lista com 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
+      <li><b>Cole no ChatGPT</b> e, se quiser, mande fotos de referência junto. Ele mostra primeiro uma lista com 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
       <li><b>Volte aqui pelo mesmo link</b> e confira mês a mês, como você fez com a Marina.</li>
     </ol>
+    <div class="tip">
+      <b>Dica pra sua retrospectiva ficar melhor: mande fotos de referência.</b>
+      <ul>
+        <li><b>1 ou 2 fotos suas</b>, com o rosto bem iluminado. O ChatGPT usa só como inspiração pro personagem ficar parecido com você.</li>
+        <li><b>Fotos de momentos do ano:</b> um lugar, um bicho, um objeto marcante. Ajudam a montar o cenário dentro do globo.</li>
+        <li>Pode mandar junto com o prompt ou quando ele perguntar. <b>Evite fotos de crianças:</b> no globo elas aparecem como objetos, tipo um carrinho ou um brinquedo.</li>
+      </ul>
+    </div>
     <div class="row">
       <button class="pri" type="button" data-copy="prompt">Copiar prompt grátis</button>
       <a class="btn sec" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir ChatGPT</a>
@@ -331,7 +342,7 @@ footer{padding:28px 0 96px;color:var(--soft);font-size:15px}
     <h2>O que acontece com seus dados</h2>
     <div class="priv">
       <div><b>Nesta página</b><br>A conferência é feita no seu celular e nada dela é enviado. As respostas ficam guardadas só neste navegador, pra você poder voltar. <button class="sec" type="button" id="wipe" style="margin-top:10px">Apagar minhas respostas</button></div>
-      <div><b>No ChatGPT</b><br>A conversa fica na sua conta, com as regras da OpenAI. O Pílula não vê nada do que você escreve lá.</div>
+      <div><b>No ChatGPT</b><br>A conversa e as fotos que você mandar ficam na sua conta, com as regras da OpenAI. O Pílula não vê nada do que você escreve ou envia lá.</div>
       <div><b>No pedido do guia</b><br>Guardamos só o seu e-mail e se você quer novidades. Pra sair ou apagar seus dados, fale com a gente no Direct do @piluladedados.</div>
     </div>
   </div>
