@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu 2026 aos olhos da IA</title>
+<meta name="claude:search" content="Página do Pílula Lab para a trend de fim de ano: a pessoa copia um prompt, cria no ChatGPT uma retrospectiva do ano em forma de globo de neve e depois confere mês a mês quantas lembranças a IA acertou. Visual azul-noite com grade técnica, fita dourada e um globo de neve desenhado em linhas. Também apresenta o método P.I.L.U.L.A. para checar respostas de IA.">
+<meta name="description" content="Crie seu globo de neve no ChatGPT, confira as 12 lembranças e descubra quantas a IA acertou. Grátis e sem cadastro.">
+<meta property="og:title" content="Meu 2026 aos olhos da IA · Pílula Lab">
+<meta property="og:description" content="Crie seu globo de neve, confira as lembranças e descubra como verificar respostas da IA.">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%2212%22 fill=%22%2313406E%22 stroke=%22%2300B4D8%22 stroke-width=%222%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2224%22 height=%225%22 fill=%22%23FFC857%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Exo 2";src:url(assets/fonts/exo2.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Share Tech Mono";src:url(assets/fonts/sharetechmono.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#0B2545;--panel:#13406E;--line:rgba(0,180,216,.14);--ink:#F6F1E4;--soft:#B9C9DA;--gold:#FFC857;--cyan:#00B4D8;--coral:#FF6B5B;--brown:#3A2410}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Exo 2",system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+h2{font-size:clamp(28px,6vw,40px)}
+p{margin:0 0 1em}
+a{color:var(--cyan)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.mono{font-family:"Share Tech Mono",ui-monospace,monospace}
+button,.btn{font:inherit;font-weight:700;border-radius:14px;min-height:48px;padding:12px 20px;cursor:pointer;border:2px solid var(--gold);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;text-align:center}
+.pri{background:var(--gold);color:var(--brown)}
+.sec{background:transparent;color:var(--gold)}
+button:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.note{font-size:15px;color:var(--soft)}
+section{padding:56px 0;border-top:1px solid rgba(0,180,216,.25)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding-block:20px 32px;display:grid;gap:22px;align-items:center}
+.hero h1{font-size:clamp(38px,9vw,60px);letter-spacing:-.01em}
+.hero p{font-size:19px;max-width:30em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 10px}
+.ctas>*{flex:1 1 210px}
+.globe{width:100%;max-height:52vh;display:block;margin:0 auto}
+.snow{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(320px)}}
+.brand{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-size:15px;color:var(--soft)}
+.brand b{color:var(--ink)}
+@media(min-width:820px){.hero{grid-template-columns:1.05fr .95fr;padding-block:48px 56px}.globe{max-height:72vh}}
+</style>
+<header class="wrap brand"><span><b>Pílula Lab</b> · Pílula de Dados</span><span class="mono">RETRO 2026</span></header>
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Meu 2026 aos olhos da IA</h1>
+    <p>Se o seu ano coubesse num globo de neve, o que a IA colocaria dentro? E quantas dessas lembranças você consegue confirmar?</p>
+    <div class="ctas">
+      <button class="pri" type="button" data-copy="prompt">Copiar prompt grátis</button>
+      <a class="btn sec" href="#conferir">Já gerei minha imagem</a>
+    </div>
+    <p class="note" id="copyMsg" aria-live="polite">Grátis e sem cadastro. O que você marcar aqui fica só no seu celular.</p>
+  </div>
+  <svg class="globe" viewBox="0 30 400 430" role="img" aria-label="Desenho de um globo de neve com uma fita dourada marcando os 12 meses e uma lupa conferindo outubro">
+    <defs><clipPath id="gc"><circle cx="200" cy="190" r="148"/></clipPath></defs>
+    <circle cx="200" cy="190" r="150" fill="#13406E" fill-opacity=".55" stroke="#00B4D8" stroke-width="2"/>
+    <g fill="none" stroke="#00B4D8" stroke-opacity=".35" stroke-dasharray="4 6">
+      <ellipse cx="200" cy="190" rx="60" ry="150"/><ellipse cx="200" cy="190" rx="115" ry="150"/><ellipse cx="200" cy="190" rx="150" ry="45"/>
+    </g>
+    <g clip-path="url(#gc)">
+      <ellipse cx="200" cy="300" rx="170" ry="40" fill="#F6F1E4" fill-opacity=".9"/>
+      <polygon points="200,128 166,196 182,196 156,240 244,240 218,196 234,196" fill="#0B2545" stroke="#00B4D8" stroke-width="2"/>
+      <circle cx="200" cy="126" r="5" fill="#FFC857"/>
+      <g stroke="#0B2545" stroke-width="2">
+        <rect x="128" y="226" width="34" height="30" rx="3" fill="#FF6B5B"/><rect x="236" y="222" width="38" height="34" rx="3" fill="#FFC857"/><rect x="276" y="234" width="28" height="22" rx="3" fill="#00B4D8"/>
+      </g>
+      <g fill="#F6F1E4">
+        <circle class="snow" cx="90" cy="60" r="3" style="animation-duration:7s"/><circle class="snow" cx="140" cy="30" r="2" style="animation-duration:9s;animation-delay:-3s"/><circle class="snow" cx="230" cy="40" r="3" style="animation-duration:8s;animation-delay:-5s"/><circle class="snow" cx="290" cy="70" r="2" style="animation-duration:10s;animation-delay:-1s"/><circle class="snow" cx="320" cy="20" r="3" style="animation-duration:7.5s;animation-delay:-6s"/><circle class="snow" cx="170" cy="80" r="2" style="animation-duration:11s;animation-delay:-2s"/><circle class="snow" cx="260" cy="10" r="2" style="animation-duration:9.5s;animation-delay:-7s"/><circle class="snow" cx="110" cy="0" r="3" style="animation-duration:8.5s;animation-delay:-4s"/>
+      </g>
+    </g>
+    <path d="M110 330 L290 330 L318 400 L82 400 Z" fill="#6B4423" stroke="#0B2545" stroke-width="2"/>
+    <rect x="160" y="352" width="80" height="28" rx="4" fill="#FFC857"/>
+    <text x="200" y="372" text-anchor="middle" class="mono" font-size="16" fill="#3A2410">• 2026</text>
+    <g id="bands" class="mono" font-size="14" fill="#3A2410" text-anchor="middle"></g>
+    <g transform="translate(143 323)">
+      <line x1="-24" y1="24" x2="-52" y2="52" stroke="#00B4D8" stroke-width="9" stroke-linecap="round"/>
+      <circle r="32" fill="#FFFFFF" fill-opacity=".12" stroke="#00B4D8" stroke-width="5"/>
+      <circle cx="30" cy="-30" r="15" fill="#FF6B5B"/>
+      <text x="30" y="-23" text-anchor="middle" font-size="21" font-weight="800" fill="#0B2545">?</text>
+    </g>
+    <text x="200" y="440" text-anchor="middle" font-size="15" fill="#B9C9DA">Pílula de Dados</text>
+  </svg>
+</div>
+
+<style>
+.steps{display:grid;gap:14px;margin:22px 0;padding:0;list-style:none;counter-reset:s}
+.steps li{background:rgba(19,64,110,.75);border-radius:16px;padding:16px 18px 16px 64px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--brown);font-weight:800;display:grid;place-items:center}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+details{background:rgba(19,64,110,.55);border-radius:14px;padding:12px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+textarea{width:100%;min-height:220px;font:14px/1.45 "Share Tech Mono",ui-monospace,monospace;background:#081a33;color:var(--ink);border:1px solid var(--cyan);border-radius:10px;padding:10px;margin-top:10px}
+.warn{border:2px solid var(--coral);border-radius:16px;padding:14px 18px;margin-top:18px}
+.warn b{color:var(--coral)}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="criar">
+  <div class="wrap">
+    <h2>Crie o seu em 3 passos</h2>
+    <ol class="steps">
+      <li><b>Copie o prompt.</b> Um toque no botão e ele vai pra área de transferência.</li>
+      <li><b>Cole no ChatGPT.</b> Ele mostra primeiro uma lista com 12 lembranças. Guarde essa lista: é ela que você vai conferir.</li>
+      <li><b>Volte aqui pelo mesmo link</b> e confira mês a mês o que a IA acertou.</li>
+    </ol>
+    <div class="row">
+      <button class="pri" type="button" data-copy="prompt">Copiar prompt</button>
+      <a class="btn sec" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir ChatGPT</a>
+    </div>
+    <p class="note">Antes de sair: o link continua no Direct do @piluladedados. Quando a imagem ficar pronta, toque nele de novo e venha conferir.</p>
+    <details id="manual">
+      <summary>Ver o prompt e copiar à mão</summary>
+      <textarea id="promptBox" readonly aria-label="Prompt completo"></textarea>
+    </details>
+    <details>
+      <summary>O texto da arte saiu errado?</summary>
+      <p class="note" style="margin-top:10px">Cole isto na mesma conversa do ChatGPT:</p>
+      <textarea id="fixBox" readonly aria-label="Prompt de correção" style="min-height:110px"></textarea>
+      <div class="row"><button class="sec" type="button" data-copy="fix">Copiar correção</button></div>
+    </details>
+    <div class="warn"><b>Antes de postar, revise a imagem.</b> Tire nome e rosto de criança, endereço e qualquer coisa que você não mostraria pra um desconhecido.</div>
+  </div>
+</section>
+
+<style>
+.card{background:var(--panel);border-radius:22px;padding:22px 20px;margin-top:20px;max-width:640px;box-shadow:0 0 0 2px rgba(0,180,216,.35)}
+.prog{height:8px;border-radius:8px;background:#0B2545;overflow:hidden;margin:6px 0 18px}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.month{font-size:clamp(40px,11vw,64px);font-weight:900;margin:0 0 4px;outline:none}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{justify-content:flex-start;text-align:left;background:#0B2545;color:var(--ink);border:2px solid rgba(0,180,216,.45);width:100%;padding:12px 14px}
+.opt[aria-pressed=true]{border-color:var(--gold);background:#1b3a5f}
+.opt .sym{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:900;background:var(--c);color:#0B2545}
+.opt small{display:block;font-weight:500;color:var(--soft);font-size:14px}
+.nav{display:flex;gap:10px;justify-content:space-between}
+@media(min-width:620px){.opts{grid-template-columns:1fr 1fr}}
+</style>
+<section id="conferir">
+  <div class="wrap">
+    <h2>A IA acertou seu ano?</h2>
+    <p>Abra a <b>primeira lista</b> que o ChatGPT mostrou e confira mês por mês. Vale olhar o calendário, as fotos e as mensagens. Julgue a lista, não o desenho.</p>
+    <p class="note">Se a IA disse que vocês conversaram sobre um tema naquele mês, confira se a conversa foi mesmo naquele mês.</p>
+    <div class="card" id="card" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.big{font-size:clamp(56px,16vw,96px);font-weight:900;color:var(--gold);line-height:1;margin:6px 0 10px}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:18px 0}
+.strip div{background:#0B2545;border-radius:10px;padding:8px 4px;text-align:center;border-top:4px solid var(--c)}
+.strip b{display:block;font-size:20px;color:var(--c)}
+.strip span{font-size:13px;color:var(--soft)}
+@media(min-width:620px){.strip{grid-template-columns:repeat(12,minmax(0,1fr))}}
+</style>
+<section id="resultado" hidden>
+  <div class="wrap">
+    <h2>Seu resultado</h2>
+    <div class="card">
+      <div class="big" id="rBig"></div>
+      <p id="rHead" style="font-size:20px;font-weight:700"></p>
+      <p id="rText"></p>
+      <div class="strip" id="rStrip"></div>
+      <p id="rCov" class="note"></p>
+      <p id="rImg" class="note"></p>
+      <div class="row">
+        <button class="pri" type="button" id="invite">Copiar convite pros Stories</button>
+        <button class="sec" type="button" id="review">Revisar respostas</button>
+      </div>
+      <p class="note" id="inviteMsg" aria-live="polite">Pra postar: salve a imagem no ChatGPT, poste no Story e marque @piluladedados. Viu o globo no nosso Story? Toque na figurinha Sua vez e poste o seu.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pilula{display:grid;gap:10px;margin:22px 0;padding:0;list-style:none}
+.pilula li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:rgba(19,64,110,.75);border-radius:16px;padding:12px 16px}
+.pilula .L{font-size:40px;font-weight:900;color:var(--gold);text-align:center;line-height:1}
+.pilula span{color:var(--soft);display:block}
+.offer{background:var(--gold);color:var(--brown);border-radius:22px;padding:22px 20px}
+.offer h3{font-size:26px}
+.offer .btn{background:var(--brown);color:var(--gold);border-color:var(--brown)}
+.offer .note{color:var(--brown)}
+@media(min-width:820px){.pilula{grid-template-columns:1fr 1fr}}
+</style>
+<section id="guia">
+  <div class="wrap">
+    <h2>Da sua vida, você consegue conferir.</h2>
+    <p style="font-size:19px">E quando a resposta é sobre algo que você ainda está aprendendo? Uma conta, uma lei, um artigo pro trabalho? Para isso existe o método P.I.L.U.L.A.</p>
+    <ol class="pilula" id="pilula"></ol>
+    <div class="offer" id="offer" hidden>
+      <h3>Guia grátis: Como pegar a IA inventando</h3>
+      <p>O método P.I.L.U.L.A. com exemplos reais e um checklist pra salvar no celular. Deixe seu e-mail e baixe na hora.</p>
+      <a class="btn" id="guiaLink" href="#" target="_blank" rel="noopener">Quero o guia grátis</a>
+      <p class="note" style="margin:12px 0 0">Novidades do Pílula só se você marcar no formulário. Dá pra sair quando quiser.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.priv{display:grid;gap:12px;margin:18px 0}
+.priv div{background:rgba(19,64,110,.55);border-radius:14px;padding:14px 16px}
+footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
+@media(min-width:820px){.priv{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="privacidade">
+  <div class="wrap">
+    <h2>O que acontece com seus dados</h2>
+    <div class="priv">
+      <div><b>Nesta página</b><br>Nada é enviado. A conta é feita no seu celular. As respostas ficam guardadas só neste navegador, pra você poder voltar. <button class="sec" type="button" id="wipe" style="margin-top:10px">Apagar minhas respostas</button></div>
+      <div><b>No ChatGPT</b><br>A conversa fica na sua conta, com as regras da OpenAI. O Pílula não vê nada do que você escreve lá.</div>
+      <div><b>No formulário do guia</b><br>Guardamos seu e-mail para enviar o guia. Novidades só se você marcar. Pra sair ou apagar seus dados, fale com a gente no Direct do @piluladedados.</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap">Pílula de Dados · <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener">@piluladedados</a> · prompt versão 1.1</footer>
+
+<script type="text/plain" id="promptText">Crie “Meu 2026 aos olhos da IA”, uma retrospectiva pessoal em forma de globo de neve natalino para Instagram Stories. Trabalhe em português do Brasil.
+
+ETAPA 1 — MINHAS LEMBRANÇAS
+
+Use apenas conversas, memórias e informações de 2026 que você realmente consegue consultar. Procure acontecimentos, mudanças, projetos, hobbies, aprendizados, conquistas e pequenos detalhes que me representem. Priorize o que é específico sobre mim. Uma pergunta sobre um assunto não prova que eu vivi aquilo. Diferencie planos de realizações e a data da conversa da data do fato.
+
+Mostre primeiro uma lista em texto, de JAN a DEZ, com uma legenda de até quatro palavras por mês, um ícone sugerido e a origem da informação. Use “acontecimento” para um fato com mês conhecido, “tema de conversa” quando souber que conversamos sobre o tema naquele mês ou “sem registro” quando faltar evidência. Mantenha visível essa primeira lista para eu poder conferir depois. Não invente datas, acontecimentos ou citações. Não transforme uma dúvida em lembrança confirmada.
+
+Escolha apenas detalhes adequados a uma publicação pública. Omita informações íntimas, dados de saúde, valores financeiros, endereços, segredos profissionais, nomes de terceiros e detalhes sobre menores que permitam identificá-los. Não presuma minha aparência, profissão, religião, família ou relacionamentos.
+
+Em uma única mensagem, peça meu primeiro nome ou apelido para a placa, se necessário, e pergunte se quero corrigir algo, completar os meses sem registro ou enviar fotos opcionais. Se você tiver pouco ou nenhum histórico, peça que eu liste alguns momentos com seus respectivos meses. Posso deixar meses vazios. Se eu responder “gerar”, siga com o que houver. Se faltar nome, use apenas “2026”. Aguarde minha resposta antes de desenhar.
+
+ETAPA 2 — MINHA ARTE
+
+Use minhas correções. Marque as lembranças fornecidas por mim nesta etapa como “eu completei” somente na lista em texto. Para um mês vazio, desenhe um pequeno floco e escreva o mês sem inventar legenda. Não imprima origens, instruções ou avaliações na arte.
+
+Gere uma única imagem vertical 9:16 na maior resolução disponível, com acabamento de fotografia publicitária natalina. Fundo azul-noite profundo, pinheiros nas bordas, mesa de madeira, luzes douradas desfocadas, neve delicada e iluminação aconchegante. Use marfim, azul-noite, dourado e toques de vermelho.
+
+No centro, um globo de cristal transparente ocupando cerca de 75% da largura, com neve, uma árvore iluminada e um diorama em miniatura. Represente-me como personagem cartoon 3D colecionável, com formas arredondadas, olhos expressivos, cabelo coerente com as referências, roupas de tricô e textura artesanal. Use fotos somente como inspiração para os traços gerais. Sem rostos fotográficos. Se minha aparência for desconhecida, use uma cena simbólica com objetos em meu lugar.
+
+Inclua apenas pessoas e animais relevantes cuja presença eu tenha confirmado. Crianças aparecem só como objetos simbólicos, como um carrinho, um brinquedo ou um sapatinho, sem rosto e sem nome na arte. Escolha de três a seis objetos ligados às minhas lembranças. Esconda discretamente um detalhe que eu possa reconhecer, se houver uma referência real. Preserve espaço para os personagens. Use uma base de madeira com placa de latão gravada com meu primeiro nome ou apelido e “• 2026”.
+
+Envolva o globo com uma única fita larga de cetim dourado em espiral, com quatro trechos frontais quase horizontais. As dobras passam pelas laterais e por trás da esfera. Termine com um laço pequeno no canto inferior direito. Não cubra rostos. Organização obrigatória de cima para baixo:
+
+Título em marfim “Meu 2026 aos olhos da IA”
+Faixa 1 — JAN | FEV | MAR
+Faixa 2 — ABR | MAI | JUN
+Globo central e placa
+Faixa 3 — JUL | AGO | SET
+Faixa 4 — OUT | NOV | DEZ
+Frase final personalizada
+Assinatura “Pílula de Dados”
+
+Cada faixa tem três colunas iguais. Em cada coluna, coloque um ícone minimalista, o mês em maiúsculas e a legenda combinada. Letras grandes em marrom muito escuro sobre o dourado. Confira acentuação, ordem e os 12 meses, sem repetir nenhum. Deixe margens livres em cima e embaixo para a interface dos Stories.
+
+Escreva no rodapé uma frase original de até 12 palavras, inspirada em uma lembrança concreta minha. Não use frases motivacionais genéricas. Abaixo dela, assine discretamente “Pílula de Dados”.
+
+Gere a imagem se a ferramenta estiver disponível. Se não estiver, entregue a lista e uma descrição personalizada pronta para um gerador de imagens. Em texto separado, indique os meses que completei e convide-me a comparar a primeira lista com a arte. Não revele o detalhe escondido.
+
+Termine perguntando “Das lembranças que eu sugeri, quantas você conseguiu confirmar? Volte ao Pílula Lab pelo link que recebeu para fazer o teste.”</script>
+<script type="text/plain" id="fixText">Preserve o globo, os personagens e a composição. Corrija somente as legendas que diferem da lista final aprovada. Confira os meses em ordem, sem repetições. Se não conseguir reproduzir o texto com fidelidade, informe quais trechos ainda preciso revisar.</script>
+<script>
+{
+// Link do formulário do guia (Google Forms, MailerLite, Brevo...). Vazio = bloco escondido.
+const GUIA_URL = "";
+
+const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+const OPS = [
+  {k:"acertou", s:"✓", c:"#3DDC97", t:"Acertou", d:"A lembrança e o mês estão certos"},
+  {k:"trocou", s:"↔", c:"#FFC857", t:"Trocou o mês", d:"Aconteceu, mas em outra data"},
+  {k:"nao", s:"✗", c:"#FF6B5B", t:"Não aconteceu", d:"Tenho como provar que não foi assim"},
+  {k:"naosei", s:"?", c:"#B9C9DA", t:"Não sei confirmar", d:"Não tenho como checar"},
+  {k:"completei", s:"✎", c:"#00B4D8", t:"Eu completei", d:"Fui eu que contei essa lembrança"},
+  {k:"vazio", s:"·", c:"#5C7591", t:"Sem lembrança", d:"O mês ficou em branco"}
+];
+const IMG = [{k:"sim",t:"Sim"},{k:"nao",t:"Não"},{k:"naocomparei",t:"Não comparei"}];
+const PILULA = [
+  ["P","Procure a fonte","De onde veio essa informação?"],
+  ["I","Inspecione os detalhes","Nomes, datas e números batem? Se tem conta, refaça."],
+  ["L","Leia a fonte de verdade","Ela diz mesmo isso?"],
+  ["U","Use outra fonte","Alguém independente confirma? Ou pergunte de novo, em outra conversa."],
+  ["L","Localize o chute","O que é fato, estimativa ou opinião?"],
+  ["A","Avalie o estrago","E se estiver errado?"]
+];
+const KEY = "retro2026-v1";
+const $ = id => document.getElementById(id);
+const op = k => OPS.find(o => o.k === k);
+const fresh = () => ({i:0, a:Array(12).fill(null), img:null, done:false});
+let state;
+
+function calc(a){
+  const n = {}; OPS.forEach(o => n[o.k] = a.filter(x => x === o.k).length);
+  const verif = n.acertou + n.trocou + n.nao, sug = verif + n.naosei;
+  return {n, verif, sug, conf: verif ? n.acertou / verif : null};
+}
+const pl = (q, um, varios) => q === 1 ? um : varios;
+
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); return s && Array.isArray(s.a) && s.a.length === 12 ? s : null; }catch(e){ return null; } }
+
+function renderCard(){
+  const c = $("card");
+  if (state.i < 12){
+    const cur = state.a[state.i];
+    c.innerHTML = `<div class="note mono">MÊS ${state.i+1} DE 12</div>
+      <div class="prog"><i style="width:${state.i/12*100}%"></i></div>
+      <h3 class="month" tabindex="-1" id="mh">${MESES[state.i]}</h3>
+      <p>O que a IA disse sobre este mês, na primeira lista?</p>
+      <div class="opts">${OPS.map(o => `<button type="button" class="opt" data-k="${o.k}" aria-pressed="${cur===o.k}" style="--c:${o.c}"><span class="sym">${o.s}</span><span>${o.t}<small>${o.d}</small></span></button>`).join("")}</div>
+      <div class="nav"><button type="button" class="sec" id="back" ${state.i?"":"disabled"}>Voltar</button>${cur?'<button type="button" class="sec" id="next">Próximo</button>':""}</div>`;
+  } else {
+    c.innerHTML = `<div class="note mono">ÚLTIMA PERGUNTA, OPCIONAL</div>
+      <div class="prog"><i style="width:100%"></i></div>
+      <h3 class="month" tabindex="-1" id="mh" style="font-size:28px">A imagem mudou ou apagou alguma legenda da lista?</h3>
+      <p class="note">Erro de desenho não é erro de lembrança. Por isso ele fica fora da conta.</p>
+      <div class="opts">${IMG.map(o => `<button type="button" class="opt" data-img="${o.k}" aria-pressed="${state.img===o.k}" style="--c:#00B4D8">${o.t}</button>`).join("")}</div>
+      <div class="nav"><button type="button" class="sec" id="back">Voltar</button><button type="button" class="pri" id="finish">Ver meu resultado</button></div>`;
+  }
+}
+
+function renderResult(){
+  const r = calc(state.a), n = r.n, sec = $("resultado");
+  sec.hidden = false;
+  let big, head;
+  if (!r.sug){ big = "—"; head = "Ainda não temos lembranças suficientes para calcular um resultado."; }
+  else if (!r.verif){ big = "—"; head = `A IA sugeriu ${r.sug} ${pl(r.sug,"lembrança","lembranças")}, mas você não conseguiu confirmar nenhuma. Sem evidência, não dá pra saber se ela acertou.`; }
+  else if (n.acertou === r.verif){ big = `${n.acertou} de ${r.verif}`; head = "Você confirmou todas as lembranças que conseguiu verificar. Que evidência usou para conferir?"; }
+  else { big = `${n.acertou} de ${r.verif}`; head = `Você confirmou ${n.acertou} das ${r.verif} lembranças que conseguiu verificar.`; }
+  const parts = [];
+  if (n.trocou) parts.push(`Em ${n.trocou} ${pl(n.trocou,"delas","delas")}, a IA trocou o mês.`);
+  if (n.nao) parts.push(`${n.nao} ${pl(n.nao,"não aconteceu","não aconteceram")}.`);
+  if (n.naosei) parts.push(`${n.naosei} ${pl(n.naosei,"ficou","ficaram")} sem confirmação.`);
+  if (n.completei) parts.push(`${n.completei} ${pl(n.completei,"foi completada","foram completadas")} por você.`);
+  if (n.vazio) parts.push(`${n.vazio} ${pl(n.vazio,"ficou","ficaram")} em branco.`);
+  $("rBig").textContent = big; $("rHead").textContent = head; $("rText").textContent = parts.join(" ");
+  $("rStrip").innerHTML = state.a.map((k,i) => { const o = op(k) || OPS[5]; return `<div style="--c:${o.c}"><b>${o.s}</b><span class="mono">${MESES[i].slice(0,3).toUpperCase()}</span></div>`; }).join("");
+  $("rCov").textContent = `A IA sugeriu lembranças para ${r.sug} de 12 meses. Meses que você completou ou que ficaram em branco não entram na conta.`;
+  $("rImg").textContent = state.img === "sim" ? "A imagem mudou alguma legenda da lista. Isso é erro de desenho, não de lembrança, e fica fora da conta." : "";
+}
+
+function render(){ renderCard(); if (state.done) renderResult(); else $("resultado").hidden = true; }
+function focusHead(){ const h = $("mh"); if (h) h.focus({preventScroll:true}); }
+
+let timer;
+$("card").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.k){
+    state.a[state.i] = b.dataset.k; save(); renderCard();
+    clearTimeout(timer); timer = setTimeout(() => { state.i++; save(); renderCard(); focusHead(); }, 220);
+  } else if (b.dataset.img){ state.img = b.dataset.img; save(); renderCard(); }
+  else if (b.id === "back" && state.i > 0){ clearTimeout(timer); state.i--; save(); renderCard(); focusHead(); }
+  else if (b.id === "next"){ state.i++; save(); renderCard(); focusHead(); }
+  else if (b.id === "finish"){ state.done = true; save(); renderResult(); $("resultado").scrollIntoView({behavior:"smooth"}); }
+});
+
+$("review").addEventListener("click", () => { state.i = 0; state.done = false; save(); render(); $("conferir").scrollIntoView({behavior:"smooth"}); });
+$("wipe").addEventListener("click", () => { try{ localStorage.removeItem(KEY); }catch(e){} state = fresh(); render(); $("wipe").textContent = "Respostas apagadas"; });
+
+async function copyText(text, box){
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch(e){
+    try { box.value = text; box.focus(); box.select(); if (document.execCommand("copy")) return true; } catch(_){}
+    return false;
+  }
+}
+const PROMPT = $("promptText").textContent.trim(), FIX = $("fixText").textContent.trim();
+$("promptBox").value = PROMPT; $("fixBox").value = FIX;
+document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
+  const isFix = b.dataset.copy === "fix";
+  const ok = await copyText(isFix ? FIX : PROMPT, isFix ? $("fixBox") : $("promptBox"));
+  const msg = $("copyMsg");
+  if (ok){ b.textContent = "Copiado ✓"; if (!isFix) msg.textContent = "Prompt copiado! Cole no ChatGPT. Depois volte por este mesmo link pra conferir."; }
+  else { $("manual").open = true; msg.textContent = "Não deu pra copiar sozinho. Abra “Ver o prompt e copiar à mão”, logo abaixo."; }
+}));
+
+$("invite").addEventListener("click", async () => {
+  const r = calc(state.a);
+  const score = r.verif ? ` ${r.n.acertou} de ${r.verif} certas.` : "";
+  const t = `Meu 2026 aos olhos da IA 🎄 Eu conferi o meu.${score} E o seu? Procura @piluladedados e manda RETRO no Direct.`;
+  const ok = await copyText(t, $("promptBox"));
+  $("inviteMsg").textContent = ok ? "Convite copiado! Cole no seu Story." : t;
+});
+
+$("pilula").innerHTML = PILULA.map(p => `<li><span class="L">${p[0]}</span><div><b>${p[1]}</b><span>${p[2]}</span></div></li>`).join("");
+if (GUIA_URL){ $("guiaLink").href = GUIA_URL; $("offer").hidden = false; } else { document.querySelector("#privacidade .priv div:last-child").hidden = true; }
+
+// fita do globo: 4 trechos, 3 meses cada
+const BANDS = [[70,["JAN","FEV","MAR"]],[118,["ABR","MAI","JUN"]],[262,["JUL","AGO","SET"]],[310,["OUT","NOV","DEZ"]]];
+$("bands").innerHTML = BANDS.map(([y,m]) => {
+  const h = Math.sqrt(150*150 - (y+12-190)**2) + 14, x1 = 200 - h, x2 = 200 + h, w = (x2 - x1) / 3;
+  return `<path d="M${x1} ${y} Q200 ${y+12} ${x2} ${y} L${x2} ${y+24} Q200 ${y+36} ${x1} ${y+24} Z" fill="#FFC857" stroke="#3A2410" stroke-opacity=".35"/>` +
+    m.map((t,j) => `<text x="${x1 + w*(j+.5)}" y="${y+18 + (j===1?5:2)}">${t}</text>`).join("");
+}).join("");
+
+function start(d){ state = (d && Array.isArray(d.a)) ? d : (load() || fresh()); render(); }
+const hot = window.claude && window.claude.hot;
+if (hot){ hot.snapshot(() => state); hot.ready ? hot.ready(start) : start(hot.data); } else start(null);
+window.__calc = calc;
+}
+</script>
+</body>
+</html>
