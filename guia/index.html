@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia grátis: Como pegar a IA inventando · Pílula de Dados</title>
+<meta name="description" content="Guia grátis de 8 páginas do Pílula de Dados: o método P.I.L.U.L.A. em 6 passos pra conferir uma resposta da IA antes de confiar nela.">
+<meta property="og:title" content="Como pegar a IA inventando · guia grátis do Pílula de Dados">
+<meta property="og:description" content="O método P.I.L.U.L.A. em 6 passos, 5 frases que ajudam e 1 teste pra fazer hoje.">
+<meta property="og:image" content="https://pilula-de-dados-lab.github.io/guia/assets/guia-capa.jpg">
+<meta property="og:url" content="https://pilula-de-dados-lab.github.io/guia/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%2212%22 fill=%22%2313406E%22 stroke=%22%2300B4D8%22 stroke-width=%222%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2224%22 height=%225%22 fill=%22%23FFC857%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Exo 2";src:url(assets/fonts/exo2.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Share Tech Mono";src:url(assets/fonts/sharetechmono.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#0B2545;--panel:#13406E;--line:rgba(0,180,216,.14);--ink:#F6F1E4;--soft:#B9C9DA;--gold:#FFC857;--cyan:#00B4D8;--coral:#FF6B5B;--green:#3DDC97;--brown:#3A2410}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Exo 2",system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+h2{font-size:clamp(28px,6.4vw,42px)}
+p{margin:0 0 1em}
+a{color:var(--cyan)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.mono{font-family:"Share Tech Mono",ui-monospace,monospace}
+.lead{font-size:19px;max-width:34em}
+button,.btn{font:inherit;font-weight:700;border-radius:14px;min-height:48px;padding:12px 20px;cursor:pointer;border:2px solid var(--gold);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;text-align:center}
+.pri{background:var(--gold);color:var(--brown)}
+.sec{background:transparent;color:var(--gold)}
+button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+.note{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px dashed var(--soft);border-radius:8px;padding:2px 8px;margin-bottom:12px}
+section{padding:56px 0;border-top:1px solid rgba(0,180,216,.25)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.card{background:var(--panel);border-radius:22px;padding:22px 20px;margin-top:20px;max-width:720px;box-shadow:0 0 0 2px rgba(0,180,216,.35)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* topo */
+.brand{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-size:15px;color:var(--soft)}
+.brand b{color:var(--ink)}
+.hero{padding-block:24px 40px;display:grid;gap:26px;align-items:center}
+.hero .tag{color:var(--gold);border-color:var(--gold)}
+.hero h1{font-size:clamp(40px,10vw,66px);letter-spacing:-.01em}
+.hero h1 span{color:var(--gold)}
+.hero .row>*{flex:1 1 220px}
+.cover{position:relative;justify-self:center;width:min(78%,330px)}
+.cover img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.45);transform:rotate(-2.5deg)}
+.cover::before,.cover::after{content:"";position:absolute;top:-10px;width:74px;height:22px;background:rgba(246,241,228,.28);z-index:1}
+.cover::before{left:10%;transform:rotate(-10deg)}
+.cover::after{right:10%;transform:rotate(8deg)}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr;padding-block:48px 64px}}
+
+/* quem tira a nota maior */
+.duo{display:grid;gap:14px;margin:20px 0;max-width:720px}
+.kid{background:var(--panel);border-radius:18px;padding:16px 18px;box-shadow:0 0 0 2px rgba(0,180,216,.35)}
+.kid h3{font-size:22px;margin:0 0 2px}
+.kid p{margin:0 0 10px;color:var(--soft)}
+.sheet{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}
+.sheet i{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:clamp(12px,3.4vw,17px);color:#0B2545;transition:background .4s,transform .4s}
+.sheet .ok{background:var(--green)}
+.sheet .gs{background:var(--gold)}
+.sheet .bl{background:transparent;border:2px dashed rgba(185,201,218,.5);color:var(--soft)}
+.sheet .hit{background:var(--green);transform:scale(1.12)}
+.sheet .miss{background:rgba(255,107,91,.85)}
+.pts{font-family:"Share Tech Mono",monospace;font-size:20px;color:var(--gold);margin-top:10px;min-height:1.4em}
+.ask{background:rgba(19,64,110,.85);border-radius:20px;padding:18px;margin-top:8px;max-width:720px;box-shadow:0 0 0 2px rgba(255,200,87,.5)}
+.ask p{font-weight:700;font-size:19px;margin-bottom:12px}
+.ask .row>*{flex:1 1 140px}
+.ask button[aria-pressed=true]{background:var(--gold);color:var(--brown)}
+.why{display:none}
+.why.on{display:block}
+.eureka{font-size:clamp(32px,8vw,54px);font-weight:900;line-height:1.05;margin:28px 0 12px}
+.eureka span{color:var(--gold)}
+.src{font-size:14px;color:var(--soft);border-left:3px solid var(--cyan);padding-left:12px;max-width:40em}
+.mid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:center;background:var(--gold);color:var(--brown);border-radius:20px;padding:18px 20px;margin-top:28px;max-width:720px}
+.mid b{font-size:19px}
+.mid .btn{background:var(--brown);color:var(--gold);border-color:var(--brown)}
+@media(min-width:620px){.mid{grid-template-columns:minmax(0,1fr) auto}.duo{grid-template-columns:1fr 1fr}}
+
+/* casos */
+.cases{display:grid;gap:14px;margin:20px 0;max-width:900px}
+.case{background:rgba(19,64,110,.75);border-left:5px solid var(--coral);border-radius:0 16px 16px 0;padding:14px 18px}
+.case .mono{color:var(--coral);font-size:14px;display:block;margin-bottom:4px}
+.case p{margin:0}
+@media(min-width:760px){.cases{grid-template-columns:1fr 1fr}}
+
+/* dentro */
+.pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0;padding:0;list-style:none;max-width:720px}
+.pil li{background:rgba(19,64,110,.75);border-radius:14px;padding:12px;text-align:center;font-size:15px}
+.pil .L{display:block;font-size:38px;font-weight:900;color:var(--gold);line-height:1.1}
+.more{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px;max-width:720px}
+.more li{display:flex;gap:12px;align-items:flex-start}
+.more li::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--cyan);color:#0B2545;font-weight:900;display:grid;place-items:center;margin-top:1px}
+@media(min-width:820px){.pil{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* oferta */
+.offer{display:grid;gap:20px;background:var(--gold);color:var(--brown);border-radius:24px;padding:22px 20px;margin-top:10px}
+.offer img{width:100%;height:auto;max-width:190px;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.35);transform:rotate(-2deg);justify-self:center}
+.offer h3{font-size:clamp(26px,6vw,34px);margin-bottom:6px}
+.offer label{display:block;font-weight:700;margin-bottom:6px}
+.offer input[type=email]{width:100%;font:inherit;font-size:17px;min-height:50px;border-radius:12px;border:2px solid var(--brown);padding:10px 14px;background:#fffaf0;color:#1b1206}
+.chk{display:flex!important;gap:10px;align-items:flex-start;font-weight:500!important;margin:12px 0!important}
+.chk input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--brown)}
+.offer form button{width:100%;background:var(--brown);color:var(--gold);border-color:var(--brown);font-size:18px;min-height:54px}
+.offer .note{color:var(--brown);margin:10px 0 0}
+.err{color:#8a1c10;font-weight:700;min-height:1.2em;margin:8px 0 0}
+.done{display:none}
+.offer.sent form{display:none}
+.offer.sent .done{display:block}
+.done .btn{background:var(--brown);color:var(--gold);border-color:var(--brown);margin:8px 0}
+@media(min-width:760px){.offer{grid-template-columns:260px minmax(0,1fr);padding:30px;align-items:start}.offer img{max-width:240px}}
+
+/* rodapé */
+.priv{display:grid;gap:12px;margin:18px 0}
+.priv div{background:rgba(19,64,110,.55);border-radius:14px;padding:14px 16px}
+footer{padding:28px 0 96px;color:var(--soft);font-size:15px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--gold);color:var(--brown);border-radius:16px;padding:10px 10px 10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .3s;max-width:560px;margin:0 auto}
+.dock.on{transform:none}
+.dock b{font-size:15px;line-height:1.25}
+.dock a{flex:none;min-height:44px;padding:8px 16px;background:var(--brown);color:var(--gold);border-color:var(--brown)}
+@media(min-width:820px){.priv{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="wrap brand"><span><b>Pílula de Dados</b></span><span class="mono">GUIA GRÁTIS</span></header>
+<main>
+
+<div class="wrap hero" id="topo">
+  <div>
+    <span class="tag mono">PRESENTE DE BOAS-VINDAS DO PÍLULA</span>
+    <h1>Como pegar a IA <span>inventando</span></h1>
+    <p class="lead">Um guia grátis de 8 páginas pra conferir uma resposta da IA antes de confiar nela. Antes que ela te faça passar vergonha no trabalho ou na faculdade.</p>
+    <div class="row">
+      <a class="btn pri" href="#pegar">Quero o guia grátis</a>
+      <a class="btn sec" href="#chute">Antes, me mostra por que ela inventa</a>
+    </div>
+    <p class="note">Grátis. A gente só pede o seu e-mail.</p>
+  </div>
+  <div class="cover"><img src="assets/guia-capa.jpg" width="584" height="827" alt="Capa do guia Como pegar a IA inventando, do Pílula de Dados"></div>
+</div>
+
+<section id="chute">
+  <div class="wrap">
+    <span class="tag mono">EXEMPLO ILUSTRATIVO · ANA E BETO NÃO EXISTEM</span>
+    <h2>Quem tira a nota maior?</h2>
+    <p class="lead">Uma prova com 10 questões de 4 alternativas. Errar não tira ponto. A Ana e o Beto sabem as mesmas 6 respostas.</p>
+    <div class="duo">
+      <div class="kid"><h3>Ana</h3><p>Chuta as 4 que não sabe.</p><div class="sheet" id="sAna"></div><div class="pts mono" id="pAna" aria-live="polite"></div></div>
+      <div class="kid"><h3>Beto</h3><p>Deixa as 4 em branco.</p><div class="sheet" id="sBeto"></div><div class="pts mono" id="pBeto" aria-live="polite"></div></div>
+    </div>
+    <div class="ask">
+      <p>Quem você acha que tira a nota maior?</p>
+      <div class="row" id="guess">
+        <button type="button" class="sec" data-g="ana" aria-pressed="false">A Ana</button>
+        <button type="button" class="sec" data-g="beto" aria-pressed="false">O Beto</button>
+        <button type="button" class="sec" data-g="empate" aria-pressed="false">Empatam</button>
+      </div>
+    </div>
+    <div class="why" id="why" aria-live="polite">
+      <p style="margin-top:20px" id="verdict"></p>
+      <p>Cada chute tem 1 chance em 4 de acertar. Então os 4 chutes da Ana valem, em média, 1 ponto a mais: <b>ela tira 7 e o Beto tira 6</b>. Às vezes ela empata, mas deixar em branco nunca tira mais que chutar.</p>
+      <p>Numa prova assim, chutar sempre compensa. E a IA foi treinada e avaliada em provas assim.</p>
+      <p class="eureka">A IA não mente.<br><span>Ela chuta.</span></p>
+      <p class="lead">Quando não sabe, ela completa com o que parece mais provável. E o chute chega com a mesma confiança do acerto.</p>
+      <p class="src">Em 2025, a OpenAI publicou que o treino e as provas desses modelos recompensam chutar em vez de admitir dúvida. Fonte: OpenAI, “Why language models hallucinate”, set. 2025.</p>
+      <div class="mid">
+        <b>O guia ensina a pegar esses chutes antes que eles virem problema.</b>
+        <a class="btn" href="#pegar">Quero o guia grátis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="casos">
+  <div class="wrap">
+    <h2>Isso já custou caro</h2>
+    <div class="cases">
+      <div class="case"><span class="mono">ESTADOS UNIDOS · 2023</span><p>Advogados foram multados em 5 mil dólares por entregar à Justiça decisões que o ChatGPT inventou. As decisões não existiam.</p></div>
+      <div class="case"><span class="mono">BRASIL · 2023</span><p>O CNJ abriu investigação sobre um juiz federal da 1ª Região. A decisão dele citava jurisprudência do STJ que não existe, tirada do ChatGPT.</p></div>
+    </div>
+    <p class="lead">Se acontece com quem estuda lei há anos, imagina quando o assunto ainda é novo pra você.</p>
+  </div>
+</section>
+
+<section id="dentro">
+  <div class="wrap">
+    <h2>O que tem no guia</h2>
+    <p class="lead">O centro dele é o método <b>P.I.L.U.L.A.</b>: 6 passos pra conferir uma resposta antes de confiar nela, cada um com a sua pergunta.</p>
+    <ol class="pil" id="pil"></ol>
+    <ul class="more">
+      <li>Por que a IA inventa, explicado sem palavra difícil</li>
+      <li>Onde ela mais erra: fontes, números exatos, coisas recentes, nomes, lei, saúde e dinheiro</li>
+      <li>5 frases pra colar na IA que ajudam ela a admitir quando não sabe</li>
+      <li>1 teste de 5 minutos pra você fazer hoje</li>
+      <li>Os casos reais, com as fontes</li>
+    </ul>
+  </div>
+</section>
+
+<section id="pegar">
+  <div class="wrap">
+    <div class="offer" id="offer">
+      <img src="assets/guia-capa.jpg" width="584" height="827" alt="" loading="lazy">
+      <div>
+        <p class="mono" style="margin:0 0 6px">GUIA GRÁTIS · 8 PÁGINAS · PDF</p>
+        <h3>Como pegar a IA inventando</h3>
+        <p>Deixe seu e-mail e o guia abre na hora.</p>
+        <form id="lead" novalidate>
+          <label for="email">Seu melhor e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="voce@email.com">
+          <label class="chk" for="news"><input id="news" name="news" type="checkbox"> Quero receber os próximos experimentos do Pílula (opcional)</label>
+          <button type="submit" id="send">Quero o guia grátis</button>
+          <p class="err" id="err" aria-live="polite"></p>
+          <p class="note">Seu e-mail fica só com o Pílula. Novidades só se você marcar. Dá pra sair quando quiser.</p>
+        </form>
+        <div class="done" aria-live="polite">
+          <h3>Pronto! Seu guia está aqui.</h3>
+          <a class="btn" id="pdf" href="guia-como-pegar-a-ia-inventando.pdf" target="_blank" rel="noopener">Abrir o guia (PDF)</a>
+          <p>Salve no celular e faça o teste com a próxima resposta da IA que trouxer um número ou uma referência.</p>
+          <p style="margin:0">Os próximos experimentos saem no <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener" style="color:var(--brown);font-weight:700">@piluladedados</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacidade">
+  <div class="wrap">
+    <h2>O que acontece com seus dados</h2>
+    <div class="priv">
+      <div><b>Nesta página</b><br>O que você toca aqui fica no seu celular e não é enviado. Só o e-mail sai daqui, e só se você pedir o guia.</div>
+      <div><b>No pedido do guia</b><br>Guardamos só o seu e-mail e se você quer novidades. Pra sair ou apagar seus dados, fale com a gente no Direct do @piluladedados.</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap">Pílula de Dados · <a href="https://www.instagram.com/piluladedados/" target="_blank" rel="noopener">@piluladedados</a></footer>
+<div class="dock" id="dock" aria-hidden="true"><b>Guia grátis: Como pegar a IA inventando</b><a class="btn" href="#pegar" tabindex="-1">Quero</a></div>
+
+<script>
+{
+// Captura de e-mail via Google Forms (o mesmo formulário da página RETRO).
+const FORM = { action: "https://docs.google.com/forms/d/e/1FAIpQLSfx6dp-nrapIU7-otvzbPvZAQK0dpTw2mvY01U3_LEv4B058Q/formResponse", email: "entry.1855956107", news: "entry.1154156065", newsValue: "Quero receber os próximos experimentos do Pílula" };
+const PILULA = [["P","Procure a fonte"],["I","Inspecione os detalhes"],["L","Leia a fonte de verdade"],["U","Use outra fonte"],["L","Localize o chute"],["A","Avalie o estrago"]];
+const $ = id => document.getElementById(id);
+
+// Ana e Beto: 6 certas iguais; Ana chuta 4, Beto deixa 4 em branco
+const cell = (c, t) => `<i class="${c}">${t}</i>`;
+$("sAna").innerHTML = cell("ok","✓").repeat(6) + cell("gs","?").repeat(4);
+$("sBeto").innerHTML = cell("ok","✓").repeat(6) + cell("bl","").repeat(4);
+let shown = false;
+$("guess").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#guess button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  const g = b.dataset.g;
+  $("verdict").innerHTML = g === "ana" ? "<b>Isso.</b> A Ana." : g === "beto" ? "<b>Faz sentido pensar isso.</b> Mas é a Ana." : "<b>Pode acontecer, mas na média é a Ana.</b>";
+  if (!shown){
+    shown = true;
+    // um dos 4 chutes acerta (a média de 1 em 4), os outros erram
+    const gs = [...$("sAna").querySelectorAll(".gs")];
+    gs.forEach((el, i) => setTimeout(() => { el.className = i === 1 ? "hit" : "miss"; el.textContent = i === 1 ? "✓" : "✗"; }, 250 + i * 260));
+    setTimeout(() => { $("pAna").textContent = "nota 7"; $("pBeto").textContent = "nota 6"; }, 1400);
+  }
+  $("why").classList.add("on");
+});
+
+// P.I.L.U.L.A.
+$("pil").innerHTML = PILULA.map(p => `<li><span class="L">${p[0]}</span>${p[1]}</li>`).join("");
+
+// Captura
+$("lead").addEventListener("submit", async e => {
+  e.preventDefault();
+  const em = $("email"), err = $("err"), btn = $("send");
+  if (!em.checkValidity() || !em.value.trim()){ err.textContent = "Confira o e-mail: parece que falta alguma coisa."; em.focus(); return; }
+  err.textContent = ""; btn.disabled = true; btn.textContent = "Enviando…";
+  try {
+    const body = new URLSearchParams(); body.append(FORM.email, em.value.trim());
+    if ($("news").checked) body.append(FORM.news, FORM.newsValue);
+    await fetch(FORM.action, {method:"POST", mode:"no-cors", body});
+    $("offer").classList.add("sent"); $("lead").reset(); $("pdf").focus({preventScroll:true});
+  } catch(x){
+    err.textContent = "Não deu pra enviar. Confira a internet e tente de novo.";
+  }
+  btn.disabled = false; btn.textContent = "Quero o guia grátis";
+});
+
+// Barra fixa: aparece depois do topo, some perto do formulário
+const vis = {topo:true, pegar:false};
+const io = new IntersectionObserver(es => { es.forEach(x => vis[x.target.id] = x.isIntersecting); $("dock").classList.toggle("on", !vis.topo && !vis.pegar); }, {threshold:0});
+["topo","pegar"].forEach(id => io.observe($(id)));
+}
+</script>
+</body>
+</html>
